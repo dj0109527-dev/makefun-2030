@@ -4,3 +4,4 @@
 2. **仓库初始化**：建立独立的 `main` 分支仓库。外层 kit 和内层 harness 都没有 `starter/`、`vendor/` 或独立许可证，按官方目录约定建仓，`LICENSE` 使用 kit CLI 内置的 MIT 模板和 SPDX 声明。任务输入、日志、报告、会话包和本地输出不入库。离线预检已识别本次 Codex 会话。
 3. **程序入口**：实现 `main.ts`，按 harness 的 `MAKEFUN_OUTPUT_DIR` 约定写入 `entry.txt`（评测路径为 `/output/entry.txt`）。用临时输出目录运行，文件与指定句子逐字节相同，159 字节，无尾换行。
 4. **本地预览**：没有评测挂载或指定目录时，`node main.ts` 直接输出这句话；指定目录时自动创建目录，只写文件，不重复打印。
+5. **运行说明**：README 记录了 make.fun 赛事、原文、Node 版本、预览和文件模式。三个徽章使用赛事 slug、本机 GitHub CLI 当前用户名和工作目录名；发布时须与最终远端仓库核对。
