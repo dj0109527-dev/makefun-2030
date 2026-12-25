@@ -1,0 +1,9 @@
+# Local task inputs, execution logs and private handoff files
+/SPEC.md
+/run-2030.sh
+/codex-run.log
+/REPORT.md
+/transcripts*.tar.gz
+
+# Local program output
+/out/
