@@ -1,8 +1,8 @@
 # Grandma vs. the Family AI
 
 [![make.fun competition](https://make.fun/badge/u-bryanphan-funniest-one-line-world-prediction-for-183889e0.svg)](https://make.fun/bounty/u-bryanphan-funniest-one-line-world-prediction-for-183889e0)
-[![Rank](https://make.fun/badge/u-bryanphan-funniest-one-line-world-prediction-for-183889e0/277488104-dot/makefun-2030/rank.svg)](https://make.fun/bounty/u-bryanphan-funniest-one-line-world-prediction-for-183889e0/leaderboard)
-[![Reward](https://make.fun/badge/u-bryanphan-funniest-one-line-world-prediction-for-183889e0/277488104-dot/makefun-2030/reward.svg)](https://make.fun/bounty/u-bryanphan-funniest-one-line-world-prediction-for-183889e0)
+[![Rank](https://make.fun/badge/u-bryanphan-funniest-one-line-world-prediction-for-183889e0/dj0109527-dev/makefun-2030/rank.svg)](https://make.fun/bounty/u-bryanphan-funniest-one-line-world-prediction-for-183889e0/leaderboard)
+[![Reward](https://make.fun/badge/u-bryanphan-funniest-one-line-world-prediction-for-183889e0/dj0109527-dev/makefun-2030/reward.svg)](https://make.fun/bounty/u-bryanphan-funniest-one-line-world-prediction-for-183889e0)
 
 An entry for [make.fun’s Funniest One-Line World Prediction for 2030](https://make.fun/bounty/u-bryanphan-funniest-one-line-world-prediction-for-183889e0).
 
